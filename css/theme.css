@@ -260,3 +260,24 @@ main, header, footer {
   0%, 100% { text-shadow: 0 0 10px var(--neon-pink), 0 0 30px rgba(255, 79, 163, 0.5); }
   50%      { text-shadow: 0 0 20px var(--neon-pink), 0 0 60px rgba(255, 79, 163, 0.8), 0 0 90px var(--neon-violet); }
 }
+
+/* Overlay-first look: panels and hero sit on the animated background */
+body {
+  background: #0b0a2a;
+}
+
+.hud-panel {
+  background: rgba(11, 10, 42, 0.45);
+  border: 1px solid rgba(62, 232, 255, 0.35);
+  box-shadow: 0 0 24px rgba(255, 79, 163, 0.15), inset 0 0 20px rgba(62, 232, 255, 0.05);
+}
+
+.hero {
+  background: radial-gradient(ellipse at center, rgba(143, 124, 255, 0.18), transparent 70%);
+  border-radius: 12px;
+}
+
+footer {
+  background: rgba(11, 10, 42, 0.6);
+  border-top: 1px solid rgba(62, 232, 255, 0.25);
+}
