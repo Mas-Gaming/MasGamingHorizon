@@ -1,0 +1,14 @@
+{
+  "name": "goal-server",
+  "version": "1.0.0",
+  "description": "Live subscriber goal server for MasGaming Horizon",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
