@@ -1,0 +1,95 @@
+/* Made My Night theme */
+:root {
+  --neon-pink: #ff4fa3;
+  --neon-cyan: #3ee8ff;
+  --neon-violet: #8f7cff;
+  --text-main: #f4f0ff;
+  --text-muted: #b8b2e0;
+  --panel-bg: rgba(20, 16, 60, 0.55);
+  --panel-border: rgba(62, 232, 255, 0.45);
+  --grad-sky: linear-gradient(180deg, #1a1850, #0b0a2a);
+  --grad-bar: linear-gradient(90deg, var(--neon-pink), var(--neon-cyan));
+  --font-display: 'Orbitron', 'Arial Black', sans-serif;
+  --font-body: 'Rajdhani', 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--grad-sky);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+}
+
+header, nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--neon-pink);
+  text-shadow: 0 0 10px var(--neon-pink);
+  text-decoration: none;
+}
+
+nav a {
+  color: var(--neon-cyan);
+  text-decoration: none;
+  margin-left: 1.2rem;
+  font-weight: 600;
+}
+
+nav a:hover { text-shadow: 0 0 8px var(--neon-cyan); }
+
+main { max-width: 900px; margin: 0 auto; padding: 2rem; }
+
+h1, h2 {
+  font-family: var(--font-display);
+  color: var(--neon-pink);
+  text-shadow: 0 0 12px var(--neon-pink);
+}
+
+.hud-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 0 18px rgba(62, 232, 255, 0.25);
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--grad-bar);
+  box-shadow: 0 0 8px var(--neon-pink);
+  margin: 0.5rem 0 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  text-decoration: none;
+  border-radius: 4px;
+  margin: 0.3rem 0.3rem 0.3rem 0;
+}
+
+.button:hover { background: rgba(62, 232, 255, 0.15); }
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+}
